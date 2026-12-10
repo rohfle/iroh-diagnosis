@@ -2,6 +2,8 @@
 name = "irohdiag"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+description = "Terminal chat over iroh with deep connection diagnostics"
 
 [workspace]
 
