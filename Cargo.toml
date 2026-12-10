@@ -1,0 +1,24 @@
+[package]
+name = "irohdiag"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+bytes = "1"
+clap = { version = "4.6.10", features = ["derive"] }
+futures-util = "0.3"
+iroh = { version = "1.7.0", features = ["qlog", "unstable-net-report"] }
+iroh-tickets = "1.0.0"
+tokio = { version = "1", features = [
+    "rt-multi-thread",
+    "macros",
+    "io-std",
+    "io-util",
+    "signal",
+    "time",
+    "sync",
+] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
